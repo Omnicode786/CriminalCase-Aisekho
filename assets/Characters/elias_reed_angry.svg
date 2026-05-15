@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="320" viewBox="0 0 256 320">
+<defs>
+
+<linearGradient id="pBg" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#060913"/>
+  <stop offset="0.48" stop-color="#10162a"/>
+  <stop offset="1" stop-color="#05040a"/>
+</linearGradient>
+<linearGradient id="pNeon" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#21e7b2"/>
+  <stop offset="0.52" stop-color="#122524"/>
+  <stop offset="1" stop-color="#ff2f7d"/>
+</linearGradient>
+<radialGradient id="pGlow" cx="50%" cy="45%" r="60%">
+  <stop offset="0" stop-color="#21e7b2" stop-opacity="0.95"/>
+  <stop offset="1" stop-color="#21e7b2" stop-opacity="0"/>
+</radialGradient>
+</defs>
+
+<rect width="256" height="320" rx="28" fill="url(#pBg)"/>
+<circle cx="128" cy="114" r="104" fill="url(#pGlow)" opacity="0.28"/>
+<path d="M52 288 C62 222 88 190 128 190 C168 190 194 222 204 288Z" fill="#122524"/>
+<path d="M88 194 L128 260 L168 194" fill="#21e7b2" opacity="0.65"/>
+<ellipse cx="128" cy="122" rx="70" ry="82" fill="#9f735f"/>
+<path d="M58 114 C62 54 95 28 136 28 C176 28 201 61 197 118 C176 90 157 80 128 78 C98 78 78 88 58 114Z" fill="#2d2828"/>
+<path d="M74 100 L112 91" stroke="#08101c" stroke-width="7" stroke-linecap="round"/>
+<path d="M144 91 L182 100" stroke="#08101c" stroke-width="7" stroke-linecap="round"/>
+<ellipse cx="96" cy="124" rx="8" ry="10" fill="#08101c"/>
+<ellipse cx="160" cy="124" rx="8" ry="10" fill="#08101c"/>
+<path d="M128 127 L118 148 L137 148" stroke="#401a2c" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M92 166 Q128 148 164 166" stroke="#2b0611" stroke-width="5" fill="none" stroke-linecap="round"/>
+
+
+
+<rect x="18" y="236" width="220" height="62" rx="18" fill="#070a13" opacity="0.78"/>
+<text x="128" y="263" text-anchor="middle" fill="#edf8ff" font-size="20" font-family="Arial, sans-serif" font-weight="700">Elias Reed</text>
+<text x="128" y="286" text-anchor="middle" fill="#21e7b2" font-size="13" font-family="Arial, sans-serif" letter-spacing="1">SECURITY GUARD</text>
+<rect x="4" y="4" width="248" height="312" rx="28" fill="none" stroke="#21e7b2" stroke-width="3" opacity="0.75"/>
+</svg>

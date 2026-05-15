@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+<defs>
+
+<linearGradient id="cBg" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#060913"/>
+  <stop offset="0.48" stop-color="#10162a"/>
+  <stop offset="1" stop-color="#05040a"/>
+</linearGradient>
+<linearGradient id="cNeon" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#34e7ff"/>
+  <stop offset="0.52" stop-color="#7f5cff"/>
+  <stop offset="1" stop-color="#ff2f7d"/>
+</linearGradient>
+<radialGradient id="cGlow" cx="50%" cy="45%" r="60%">
+  <stop offset="0" stop-color="#34e7ff" stop-opacity="0.95"/>
+  <stop offset="1" stop-color="#34e7ff" stop-opacity="0"/>
+</radialGradient>
+</defs>
+
+<rect width="128" height="128" rx="24" fill="#07101b"/>
+<circle cx="64" cy="62" r="58" fill="url(#cGlow)" opacity="0.28"/>
+<rect x="34" y="48" width="76" height="42" rx="10" fill="#101827" stroke="#34e7ff" stroke-width="5"/><rect x="110" y="58" width="16" height="22" rx="3" fill="#d7e5f4"/><path d="M58 68 H86" stroke="#ffca5a" stroke-width="6"/>
+<rect x="4" y="4" width="120" height="120" rx="24" fill="none" stroke="#34e7ff" stroke-width="3"/>
+<text x="64" y="124" text-anchor="middle" fill="#eaf8ff" font-size="8" font-family="Arial, sans-serif">HIDDEN USB DRIVE</text>
+</svg>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="220" viewBox="0 0 360 220">
+<defs>
+
+<linearGradient id="uBg" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#060913"/>
+  <stop offset="0.48" stop-color="#10162a"/>
+  <stop offset="1" stop-color="#05040a"/>
+</linearGradient>
+<linearGradient id="uNeon" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#34e7ff"/>
+  <stop offset="0.52" stop-color="#7f5cff"/>
+  <stop offset="1" stop-color="#ff2f7d"/>
+</linearGradient>
+<radialGradient id="uGlow" cx="50%" cy="45%" r="60%">
+  <stop offset="0" stop-color="#34e7ff" stop-opacity="0.95"/>
+  <stop offset="1" stop-color="#34e7ff" stop-opacity="0"/>
+</radialGradient>
+</defs>
+
+<rect width="360" height="220" rx="28" fill="#060913"/>
+<rect x="12" y="12" width="336" height="196" rx="24" fill="#0d1320" stroke="#34e7ff" stroke-width="3"/>
+<circle cx="300" cy="54" r="54" fill="url(#uGlow)" opacity="0.3"/>
+<rect x="28" y="70" width="126" height="112" rx="18" fill="#111827"/><path d="M184 82 H316 M184 116 H294 M184 150 H316" stroke="#dcefff" stroke-width="8" opacity="0.42"/>
+<text x="28" y="46" fill="#eaf8ff" font-size="22" font-family="Arial, sans-serif" font-weight="700">Evidence Card</text>
+</svg>

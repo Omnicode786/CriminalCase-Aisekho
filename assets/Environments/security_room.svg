@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+<defs>
+
+<linearGradient id="eBg" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#060913"/>
+  <stop offset="0.48" stop-color="#10162a"/>
+  <stop offset="1" stop-color="#05040a"/>
+</linearGradient>
+<linearGradient id="eNeon" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#27dfff"/>
+  <stop offset="0.52" stop-color="#2fe8a3"/>
+  <stop offset="1" stop-color="#ff2f7d"/>
+</linearGradient>
+<radialGradient id="eGlow" cx="50%" cy="45%" r="60%">
+  <stop offset="0" stop-color="#27dfff" stop-opacity="0.95"/>
+  <stop offset="1" stop-color="#27dfff" stop-opacity="0"/>
+</radialGradient>
+</defs>
+
+<rect width="960" height="540" fill="url(#eBg)"/>
+<rect x="80" y="42" width="800" height="250" rx="24" fill="#0c1320" stroke="#273a63" stroke-width="5"/>
+<rect x="142" y="70" width="134" height="74" rx="10" fill="#07111e" stroke="#27dfff" stroke-width="3"/><path d="M152 112 L192 90 L234 122 L266 94" stroke="#d7f9ff" stroke-width="3" opacity="0.45" fill="none"/><rect x="312" y="70" width="134" height="74" rx="10" fill="#07111e" stroke="#ff2f7d" stroke-width="3"/><path d="M322 112 L362 90 L404 122 L436 94" stroke="#d7f9ff" stroke-width="3" opacity="0.45" fill="none"/><rect x="482" y="70" width="134" height="74" rx="10" fill="#07111e" stroke="#27dfff" stroke-width="3"/><path d="M492 112 L532 90 L574 122 L606 94" stroke="#d7f9ff" stroke-width="3" opacity="0.45" fill="none"/><rect x="652" y="70" width="134" height="74" rx="10" fill="#07111e" stroke="#ff2f7d" stroke-width="3"/><path d="M662 112 L702 90 L744 122 L776 94" stroke="#d7f9ff" stroke-width="3" opacity="0.45" fill="none"/><rect x="142" y="174" width="134" height="74" rx="10" fill="#07111e" stroke="#ff2f7d" stroke-width="3"/><path d="M152 216 L192 194 L234 226 L266 198" stroke="#d7f9ff" stroke-width="3" opacity="0.45" fill="none"/><rect x="312" y="174" width="134" height="74" rx="10" fill="#07111e" stroke="#27dfff" stroke-width="3"/><path d="M322 216 L362 194 L404 226 L436 198" stroke="#d7f9ff" stroke-width="3" opacity="0.45" fill="none"/><rect x="482" y="174" width="134" height="74" rx="10" fill="#07111e" stroke="#ff2f7d" stroke-width="3"/><path d="M492 216 L532 194 L574 226 L606 198" stroke="#d7f9ff" stroke-width="3" opacity="0.45" fill="none"/><rect x="652" y="174" width="134" height="74" rx="10" fill="#07111e" stroke="#27dfff" stroke-width="3"/><path d="M662 216 L702 194 L744 226 L776 198" stroke="#d7f9ff" stroke-width="3" opacity="0.45" fill="none"/>
+<path d="M0 540 L260 300 H700 L960 540Z" fill="#111827"/>
+<rect x="212" y="320" width="240" height="82" rx="16" fill="#1b2130" stroke="#34e7ff" stroke-width="3"/>
+<rect x="512" y="316" width="236" height="100" rx="16" fill="#1b111a" stroke="#ff2f7d" stroke-width="3"/>
+<circle cx="668" cy="366" r="18" fill="#ff2f7d"/>
+<rect x="548" y="346" width="84" height="38" rx="8" fill="#0a0d15"/>
+<path d="M242 358 H414 M242 382 H394" stroke="#edf8ff" stroke-width="5" opacity="0.38"/>
+<text x="480" y="510" text-anchor="middle" fill="#eaf8ff" font-size="20" font-family="Arial, sans-serif" font-weight="700">SECURITY ROOM</text>
+</svg>

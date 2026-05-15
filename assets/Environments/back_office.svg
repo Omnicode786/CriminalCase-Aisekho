@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+<defs>
+
+<linearGradient id="eBg" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#060913"/>
+  <stop offset="0.48" stop-color="#10162a"/>
+  <stop offset="1" stop-color="#05040a"/>
+</linearGradient>
+<linearGradient id="eNeon" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#29e7ff"/>
+  <stop offset="0.52" stop-color="#6f8dff"/>
+  <stop offset="1" stop-color="#ff2f7d"/>
+</linearGradient>
+<radialGradient id="eGlow" cx="50%" cy="45%" r="60%">
+  <stop offset="0" stop-color="#29e7ff" stop-opacity="0.95"/>
+  <stop offset="1" stop-color="#29e7ff" stop-opacity="0"/>
+</radialGradient>
+</defs>
+
+<rect width="960" height="540" fill="url(#eBg)"/>
+<rect x="0" y="0" width="960" height="220" fill="#10172a"/>
+<path d="M0 540 L218 220 H742 L960 540Z" fill="#15101b"/>
+<rect x="152" y="228" width="658" height="134" rx="18" fill="#1b2435" stroke="#6f8dff" stroke-width="4"/>
+<rect x="228" y="178" width="214" height="96" rx="12" fill="#0a0e18" stroke="#29e7ff" stroke-width="3"/>
+<rect x="254" y="198" width="162" height="44" fill="#16324a"/>
+<path d="M534 174 H720 V272 H534Z" fill="#201a24" stroke="#ff2f7d" stroke-width="3"/>
+<rect x="616" y="210" width="54" height="32" rx="6" fill="#09111c" stroke="#ffca5a" stroke-width="3"/>
+<rect x="476" y="198" width="66" height="42" rx="6" fill="#251e2e"/>
+<circle cx="508" cy="220" r="12" fill="#5e4b42"/>
+<path d="M330 360 L392 336 L430 378 L356 402Z" fill="#efe5d0"/>
+<path d="M590 350 L666 350 L678 392 L578 392Z" fill="#0b111d" stroke="#33e2ff" stroke-width="3"/>
+<path d="M186 126 H312 V168 H186Z" fill="#111827" stroke="#ff2f7d" stroke-width="3"/>
+<text x="480" y="510" text-anchor="middle" fill="#eaf8ff" font-size="20" font-family="Arial, sans-serif" font-weight="700">BACK OFFICE</text>
+</svg>

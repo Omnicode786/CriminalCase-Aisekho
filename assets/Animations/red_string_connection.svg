@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="160" viewBox="0 0 240 160">
+<defs>
+
+<linearGradient id="aBg" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#060913"/>
+  <stop offset="0.48" stop-color="#10162a"/>
+  <stop offset="1" stop-color="#05040a"/>
+</linearGradient>
+<linearGradient id="aNeon" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#ff2f7d"/>
+  <stop offset="0.52" stop-color="#7f5cff"/>
+  <stop offset="1" stop-color="#ff2f7d"/>
+</linearGradient>
+<radialGradient id="aGlow" cx="50%" cy="45%" r="60%">
+  <stop offset="0" stop-color="#ff2f7d" stop-opacity="0.95"/>
+  <stop offset="1" stop-color="#ff2f7d" stop-opacity="0"/>
+</radialGradient>
+</defs>
+
+<rect width="240" height="160" rx="22" fill="#060913"/>
+<circle cx="120" cy="76" r="72" fill="url(#aGlow)" opacity="0.28"/>
+<path d="M24 112 L88 54 L150 100 L214 42" stroke="#ff2f7d" stroke-width="6" fill="none"/><g fill="#ffca5a"><circle cx="24" cy="112" r="8"/><circle cx="88" cy="54" r="8"/><circle cx="150" cy="100" r="8"/><circle cx="214" cy="42" r="8"/></g>
+<text x="120" y="146" text-anchor="middle" fill="#eaf8ff" font-size="12" font-family="Arial, sans-serif">STRING CONNECTION</text>
+</svg>

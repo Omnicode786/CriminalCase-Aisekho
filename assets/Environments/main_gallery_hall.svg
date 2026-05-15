@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+<defs>
+
+<linearGradient id="eBg" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#060913"/>
+  <stop offset="0.48" stop-color="#10162a"/>
+  <stop offset="1" stop-color="#05040a"/>
+</linearGradient>
+<linearGradient id="eNeon" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#17d8ff"/>
+  <stop offset="0.52" stop-color="#7f5cff"/>
+  <stop offset="1" stop-color="#ff2f7d"/>
+</linearGradient>
+<radialGradient id="eGlow" cx="50%" cy="45%" r="60%">
+  <stop offset="0" stop-color="#17d8ff" stop-opacity="0.95"/>
+  <stop offset="1" stop-color="#17d8ff" stop-opacity="0"/>
+</radialGradient>
+</defs>
+
+<rect width="960" height="540" fill="url(#eBg)"/>
+<path d="M0 0 H960 V182 C742 138 218 138 0 184Z" fill="#111b31"/>
+<rect x="38" y="42" width="194" height="132" rx="12" fill="#111827" stroke="#28d7ff" stroke-width="3"/>
+<rect x="728" y="42" width="194" height="132" rx="12" fill="#191326" stroke="#ff2f7d" stroke-width="3"/>
+<path d="M410 42 L545 42 L582 176 L374 176Z" fill="#120c1e" stroke="#8c6aff" stroke-width="4"/>
+<path d="M0 540 L266 202 H694 L960 540Z" fill="#121723"/>
+<path d="M128 540 L320 202 M326 540 L430 202 M632 540 L530 202 M832 540 L640 202" stroke="#2cf2ff" opacity="0.22" stroke-width="3"/>
+<path d="M258 334 C292 314 350 314 380 334 C344 356 294 356 258 334Z" fill="#e7edf7" opacity="0.7"/>
+<path d="M554 304 L630 238 L698 340 L622 374Z" fill="#cfd6e4" opacity="0.52"/>
+<path d="M584 344 C620 372 666 370 702 344" stroke="#8b0b24" stroke-width="12" fill="none" opacity="0.8"/>
+<path d="M516 260 L544 214 L572 260 Z" fill="#bbc6d8"/>
+<rect x="498" y="260" width="92" height="24" rx="6" fill="#c0c8d7"/>
+<g opacity="0.92"><circle cx="188" cy="332" r="20" fill="#1ee9ff"/><circle cx="212" cy="330" r="13" fill="#ff2f7d"/><path d="M178 352 L230 352" stroke="#fff" stroke-width="3"/></g>
+<rect x="810" y="192" width="62" height="36" rx="8" fill="#0a0d15" stroke="#34e7ff" stroke-width="3"/>
+<circle cx="854" cy="211" r="9" fill="#ff2f7d"/>
+<path d="M342 70 C378 140 446 120 468 70" stroke="#34e7ff" stroke-width="7" fill="none"/>
+<path d="M476 70 C498 128 572 142 616 70" stroke="#ff2f7d" stroke-width="7" fill="none"/>
+<text x="480" y="510" text-anchor="middle" fill="#eaf8ff" font-size="20" font-family="Arial, sans-serif" font-weight="700">MAIN GALLERY HALL</text>
+</svg>

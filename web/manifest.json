@@ -1,0 +1,10 @@
+{
+  "name": "Casefile: Neon District",
+  "short_name": "Casefile",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#050710",
+  "theme_color": "#050710",
+  "description": "A 2.5D AI detective mystery game MVP.",
+  "orientation": "portrait-primary"
+}

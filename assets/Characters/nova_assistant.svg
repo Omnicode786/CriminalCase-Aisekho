@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="320" viewBox="0 0 256 320">
+<defs>
+
+<linearGradient id="pBg" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#060913"/>
+  <stop offset="0.48" stop-color="#10162a"/>
+  <stop offset="1" stop-color="#05040a"/>
+</linearGradient>
+<linearGradient id="pNeon" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#29ecff"/>
+  <stop offset="0.52" stop-color="#071a2d"/>
+  <stop offset="1" stop-color="#ff2f7d"/>
+</linearGradient>
+<radialGradient id="pGlow" cx="50%" cy="45%" r="60%">
+  <stop offset="0" stop-color="#29ecff" stop-opacity="0.95"/>
+  <stop offset="1" stop-color="#29ecff" stop-opacity="0"/>
+</radialGradient>
+</defs>
+
+<rect width="256" height="320" rx="28" fill="url(#pBg)"/>
+<circle cx="128" cy="115" r="104" fill="url(#pGlow)" opacity="0.35"/>
+<path d="M52 286 C58 216 92 184 128 184 C164 184 198 216 204 286Z" fill="#071a2d"/>
+<ellipse cx="128" cy="116" rx="66" ry="80" fill="#b8d8ff"/>
+<path d="M58 120 C58 58 94 30 132 30 C172 30 199 64 198 124 C176 96 157 84 128 82 C98 84 78 96 58 120Z" fill="#071a2a"/>
+<circle cx="99" cy="124" r="8" fill="#06101c"/>
+<circle cx="157" cy="124" r="8" fill="#06101c"/>
+<path d="M96 160 Q128 178 160 160" stroke="#47152b" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M48 86 L24 68 L44 140" fill="#29ecff" opacity="0.32"/>
+<path d="M208 86 L232 68 L212 140" fill="#29ecff" opacity="0.32"/>
+<rect x="18" y="236" width="220" height="62" rx="18" fill="#070a13" opacity="0.78"/>
+<text x="128" y="263" text-anchor="middle" fill="#edf8ff" font-size="20" font-family="Arial, sans-serif" font-weight="700">Nova</text>
+<text x="128" y="286" text-anchor="middle" fill="#29ecff" font-size="13" font-family="Arial, sans-serif" letter-spacing="1">DETECTIVE ASSISTANT</text>
+<rect x="4" y="4" width="248" height="312" rx="28" fill="none" stroke="#29ecff" stroke-width="3" opacity="0.75"/>
+</svg>

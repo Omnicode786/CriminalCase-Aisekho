@@ -1,0 +1,23 @@
+Casefile: Neon District Asset Licenses
+
+All assets in this package were procedurally generated for this project on 2026-05-14.
+
+Visual assets:
+- assets/Characters
+- assets/Environments
+- assets/Clues
+- assets/UI
+- assets/Animations
+
+Audio assets:
+- assets/SFX
+- assets/Music
+
+License:
+Original project assets created for the Casefile: Neon District MVP. No copyrighted game, film, brand, celebrity, or third-party artwork is included. The project owner may use, modify, and redistribute these assets as part of this game prototype and hackathon demo.
+
+Third-party downloaded assets:
+None.
+
+Source links:
+None. No external art or audio downloads were used.

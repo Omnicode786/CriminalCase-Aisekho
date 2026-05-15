@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="320" viewBox="0 0 256 320">
+<defs>
+
+<linearGradient id="pBg" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#060913"/>
+  <stop offset="0.48" stop-color="#10162a"/>
+  <stop offset="1" stop-color="#05040a"/>
+</linearGradient>
+<linearGradient id="pNeon" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#34e7ff"/>
+  <stop offset="0.52" stop-color="#0d1526"/>
+  <stop offset="1" stop-color="#ff2f7d"/>
+</linearGradient>
+<radialGradient id="pGlow" cx="50%" cy="45%" r="60%">
+  <stop offset="0" stop-color="#34e7ff" stop-opacity="0.95"/>
+  <stop offset="1" stop-color="#34e7ff" stop-opacity="0"/>
+</radialGradient>
+</defs>
+
+<rect width="256" height="320" rx="28" fill="url(#pBg)"/>
+<circle cx="128" cy="106" r="92" fill="url(#pGlow)" opacity="0.32"/>
+<path d="M48 282 C58 214 86 184 128 184 C170 184 198 214 208 282Z" fill="#05070c"/>
+<path d="M56 96 C84 48 172 48 200 96 L186 112 C160 94 96 94 70 112Z" fill="#05070c"/>
+<ellipse cx="128" cy="124" rx="60" ry="76" fill="#070a11"/>
+<path d="M68 190 L188 190 L160 258 L96 258Z" fill="#0d1526"/>
+<path d="M92 134 L164 134" stroke="#34e7ff" stroke-width="5" stroke-linecap="round" opacity="0.82"/>
+<text x="128" y="286" text-anchor="middle" fill="#34e7ff" font-size="16" font-family="Arial, sans-serif" font-weight="700">DETECTIVE</text>
+<rect x="4" y="4" width="248" height="312" rx="28" fill="none" stroke="#34e7ff" stroke-width="3" opacity="0.65"/>
+</svg>
